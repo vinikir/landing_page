@@ -28,8 +28,8 @@ const advantages = [
 
 // Dados de contato: trocar pelos reais (WhatsApp só com dígitos, com DDI 55).
 const contato = {
-  whatsapp: '(00) 00000-0000',
-  whatsappDigitos: '5500000000000',
+  whatsapp: '(11) 96564-0477',
+  whatsappDigitos: '5511965640477',
   endereco: 'Rua da Oficina, 123',
   instagram: 'gmmotopecas',
 }
