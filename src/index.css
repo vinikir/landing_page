@@ -142,8 +142,8 @@ a {
 
 .hero h1 {
   margin: 0;
-  max-width: 12ch;
-  font-size: clamp(3.6rem, 6.4vw, 7.2rem);
+  max-width: 16ch;
+  font-size: clamp(3.2rem, 5vw, 5.6rem);
   line-height: 0.95;
 }
 
@@ -192,6 +192,9 @@ a {
   padding: 2.4rem;
   border-radius: 32px;
   align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   position: relative;
   overflow: hidden;
 }
@@ -208,6 +211,7 @@ a {
 
 .card-tag {
   display: inline-flex;
+  align-self: flex-start;
   padding: 0.35rem 0.8rem;
   border-radius: 999px;
   background: rgba(255, 110, 24, 0.16);
@@ -297,7 +301,8 @@ a {
 }
 
 .contrast-section {
-  padding: 1.5rem;
+  margin-top: 5rem;
+  padding: 2.5rem;
   border-radius: 32px;
 }
 
@@ -332,8 +337,38 @@ a {
 }
 
 .contact-card {
+  display: grid;
+  gap: 0.75rem;
   padding: 1.5rem;
   border-radius: 26px;
+}
+
+.contact-card .primary-btn {
+  text-align: center;
+  margin-bottom: 0.25rem;
+}
+
+.contact-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--text);
+  transition: border-color 180ms ease, background 180ms ease;
+}
+
+.contact-link small {
+  color: var(--muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contact-link:hover {
+  border-color: var(--accent);
+  background: rgba(255, 110, 24, 0.08);
 }
 
 @media (max-width: 900px) {
@@ -359,9 +394,18 @@ a {
     height: 56px;
   }
 
+  .content-section {
+    padding-top: 3.5rem;
+  }
+
   .hero-copy,
-  .hero-card {
+  .hero-card,
+  .contrast-section {
     padding: 1.5rem;
+  }
+
+  .contrast-section {
+    margin-top: 3.5rem;
   }
 
   .hero h1 {
@@ -371,12 +415,16 @@ a {
 
 @media (max-width: 560px) {
   .page-shell {
-    width: min(100% - 1rem, 1520px);
+    width: min(100% - 2rem, 1520px);
     padding: 0.75rem 0 3rem;
   }
 
   .hero h1 {
     font-size: 3.2rem;
+  }
+
+  .hero-card h2 {
+    font-size: 2.2rem;
   }
 
   .hero-actions {

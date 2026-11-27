@@ -26,6 +26,17 @@ const advantages = [
   'Orçamento rápido no WhatsApp',
 ]
 
+// Dados de contato: trocar pelos reais (WhatsApp só com dígitos, com DDI 55).
+const contato = {
+  whatsapp: '(00) 00000-0000',
+  whatsappDigitos: '5500000000000',
+  endereco: 'Rua da Oficina, 123',
+  instagram: 'gmmotopecas',
+}
+contato.whatsappLink = `https://wa.me/${contato.whatsappDigitos}?text=${encodeURIComponent('Olá! Quero um orçamento.')}`
+contato.mapaLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(contato.endereco)}`
+contato.instagramLink = `https://instagram.com/${contato.instagram}`
+
 export default function App() {
   return (
     <div className="page-shell" id="top">
@@ -125,9 +136,21 @@ export default function App() {
           </div>
 
           <div className="contact-card">
-            <p>WhatsApp: (00) 00000-0000</p>
-            <p>Endereço: Rua da Oficina, 123</p>
-            <p>Instagram: @gmmotopecas</p>
+            <a className="primary-btn" href={contato.whatsappLink} target="_blank" rel="noreferrer">
+              Chamar no WhatsApp
+            </a>
+            <a className="contact-link" href={contato.whatsappLink} target="_blank" rel="noreferrer">
+              <small>WhatsApp</small>
+              {contato.whatsapp}
+            </a>
+            <a className="contact-link" href={contato.mapaLink} target="_blank" rel="noreferrer">
+              <small>Endereço</small>
+              {contato.endereco}
+            </a>
+            <a className="contact-link" href={contato.instagramLink} target="_blank" rel="noreferrer">
+              <small>Instagram</small>
+              @{contato.instagram}
+            </a>
           </div>
         </section>
       </main>
