@@ -30,11 +30,10 @@ const advantages = [
 const contato = {
   whatsapp: '(11) 96564-0477',
   whatsappDigitos: '5511965640477',
-  endereco: 'Rua da Oficina, 123',
+  endereco: 'Carapicuíba, São Paulo',
   instagram: 'gempecasonline',
 }
 contato.whatsappLink = `https://wa.me/${contato.whatsappDigitos}?text=${encodeURIComponent('Olá! Quero um orçamento.')}`
-contato.mapaLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(contato.endereco)}`
 contato.instagramLink = `https://instagram.com/${contato.instagram}`
 
 export default function App() {
@@ -143,10 +142,11 @@ export default function App() {
               <small>WhatsApp</small>
               {contato.whatsapp}
             </a>
-            <a className="contact-link" href={contato.mapaLink} target="_blank" rel="noreferrer">
-              <small>Endereço</small>
+            <div className="contact-link contact-info">
+              <small>Localização</small>
               {contato.endereco}
-            </a>
+              <span className="contact-note">Vendas somente online</span>
+            </div>
             <a className="contact-link" href={contato.instagramLink} target="_blank" rel="noreferrer">
               <small>Instagram</small>
               @{contato.instagram}

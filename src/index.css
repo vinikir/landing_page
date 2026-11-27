@@ -366,6 +366,16 @@ a {
   text-transform: uppercase;
 }
 
+.contact-note {
+  color: var(--accent-soft);
+  font-size: 0.9rem;
+}
+
+.contact-link.contact-info:hover {
+  border-color: var(--line);
+  background: none;
+}
+
 .contact-link:hover {
   border-color: var(--accent);
   background: rgba(255, 110, 24, 0.08);
