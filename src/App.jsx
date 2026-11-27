@@ -1,3 +1,5 @@
+import ProdutosDisponiveis from './ProdutosDisponiveis'
+
 const highlights = [
   { value: '2500+', label: 'peças em estoque' },
   { value: '100% online', label: 'pedido pelo WhatsApp ou Instagram' },
@@ -50,6 +52,7 @@ export default function App() {
           </a>
           <nav>
             <a href="#servicos">Produtos</a>
+            <a href="#estoque">Em estoque</a>
             <a href="#diferenciais">Diferenciais</a>
             <a href="#contato">Contato</a>
           </nav>
@@ -111,6 +114,8 @@ export default function App() {
             ))}
           </div>
         </section>
+
+        <ProdutosDisponiveis whatsappDigitos={contato.whatsappDigitos} />
 
         <section id="diferenciais" className="content-section contrast-section">
           <div className="section-heading">

@@ -446,3 +446,137 @@ a {
     text-align: center;
   }
 }
+
+.aviso-estoque {
+  margin: 0 0 1.25rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(255, 110, 24, 0.35);
+  border-radius: 16px;
+  background: rgba(255, 110, 24, 0.08);
+  color: var(--accent-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.busca-produtos {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 1.25rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+}
+
+.busca-produtos:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.estado-produtos {
+  color: var(--muted);
+}
+
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.produto-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--panel);
+}
+
+.produto-img {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #fff;
+}
+
+.produto-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.produto-img .produto-img-padrao {
+  inset: 27.5%;
+  width: 45%;
+  height: 45%;
+  opacity: 0.6;
+}
+
+.produto-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1rem;
+}
+
+.produto-info h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.produto-marca {
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.produto-info strong {
+  margin-top: auto;
+  color: var(--accent);
+  font-size: 1.35rem;
+}
+
+.produto-btn {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.ver-mais {
+  display: block;
+  margin: 1.5rem auto 0;
+  background: none;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (max-width: 560px) {
+  .produtos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+
+  .produto-info {
+    padding: 0.75rem;
+  }
+
+  .produto-info h3 {
+    font-size: 0.88rem;
+  }
+
+  .produto-info strong {
+    font-size: 1.1rem;
+  }
+
+  .produto-btn {
+    padding: 0.7rem 0.5rem;
+    font-size: 0.8rem;
+  }
+}
