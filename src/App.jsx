@@ -31,7 +31,7 @@ const contato = {
   whatsapp: '(11) 96564-0477',
   whatsappDigitos: '5511965640477',
   endereco: 'Rua da Oficina, 123',
-  instagram: 'gmmotopecas',
+  instagram: 'gempecasonline',
 }
 contato.whatsappLink = `https://wa.me/${contato.whatsappDigitos}?text=${encodeURIComponent('Olá! Quero um orçamento.')}`
 contato.mapaLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(contato.endereco)}`
