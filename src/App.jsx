@@ -1,6 +1,6 @@
 const highlights = [
   { value: '2500+', label: 'peças em estoque' },
-  { value: '15 anos', label: 'de oficina especializada' },
+  { value: '100% online', label: 'pedido pelo WhatsApp ou Instagram' },
   { value: '24h', label: 'retorno para orçamento' },
 ]
 
@@ -10,18 +10,18 @@ const services = [
     text: 'Freio, transmissão, suspensão, elétrica e itens de acabamento das principais marcas.',
   },
   {
-    title: 'Revisão e manutenção',
-    text: 'Troca de óleo, revisão preventiva, diagnóstico e reparos com foco em entrega rápida.',
+    title: 'Pneus e lubrificantes',
+    text: 'Pneus, câmaras, óleos e itens de manutenção para o dia a dia da sua moto.',
   },
   {
-    title: 'Upgrade e preparação',
-    text: 'Montagem sob medida para uso urbano, trilha ou desempenho, com orientação técnica.',
+    title: 'Acessórios e equipamentos',
+    text: 'Viseiras, capas de chuva, retrovisores, antenas e acessórios para piloto e moto.',
   },
 ]
 
 const advantages = [
-  'Atendimento para motos street, trail e utilitárias',
-  'Equipe técnica com diagnóstico e instalação',
+  'Loja online em Carapicuíba, SP',
+  'Ajuda para achar a peça certa pelo modelo da moto',
   'Peças originais e linhas paralelas selecionadas',
   'Orçamento rápido no WhatsApp',
 ]
@@ -45,11 +45,11 @@ export default function App() {
             <img className="brand-logo" src="/img/logoGem.png" alt="Logo da G&M Moto Peças" />
             <div className="brand-copy">
               <p className="brand">G&amp;M Moto Peças</p>
-              <span>Peças e oficina especializada</span>
+              <span>Peças e acessórios online</span>
             </div>
           </a>
           <nav>
-            <a href="#servicos">Serviços</a>
+            <a href="#servicos">Produtos</a>
             <a href="#diferenciais">Diferenciais</a>
             <a href="#contato">Contato</a>
           </nav>
@@ -57,11 +57,11 @@ export default function App() {
 
         <div className="hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">Loja de peças + oficina especializada</p>
-            <h1>Peças certas, serviço técnico e moto pronta para rodar.</h1>
+            <p className="eyebrow">Loja online de peças para moto</p>
+            <h1>A peça certa para sua moto, sem sair de casa.</h1>
             <p className="intro">
-              Uma página pensada para destacar sua loja, captar pedidos de peças
-              e gerar contatos para revisão, manutenção e upgrades.
+              Peças de reposição, pneus, lubrificantes e acessórios. Fale com a gente
+              no WhatsApp, informe o modelo da moto e receba o orçamento.
             </p>
 
             <div className="hero-actions">
@@ -69,18 +69,18 @@ export default function App() {
                 Pedir orçamento
               </a>
               <a className="secondary-btn" href="#servicos">
-                Ver serviços
+                Ver produtos
               </a>
             </div>
           </div>
 
           <aside className="hero-card">
-            <span className="card-tag">Oficina ativa</span>
-            <h2>Atendimento para manutenção, peças e performance.</h2>
+            <span className="card-tag">Vendas online</span>
+            <h2>Atendimento rápido pelo WhatsApp e Instagram.</h2>
             <ul>
-              <li>Revisão preventiva e corretiva</li>
+              <li>Orçamento pelo modelo da moto</li>
               <li>Peças para reposição imediata</li>
-              <li>Suporte técnico para instalação</li>
+              <li>Atendimento direto com a loja</li>
             </ul>
           </aside>
         </div>
@@ -98,8 +98,8 @@ export default function App() {
 
         <section id="servicos" className="content-section">
           <div className="section-heading">
-            <p className="eyebrow">O que sua página comunica</p>
-            <h2>Uma vitrine clara para vender peças e fechar serviços.</h2>
+            <p className="eyebrow">O que vendemos</p>
+            <h2>Peças e acessórios para street, trail e utilitárias.</h2>
           </div>
 
           <div className="service-grid">
@@ -114,8 +114,8 @@ export default function App() {
 
         <section id="diferenciais" className="content-section contrast-section">
           <div className="section-heading">
-            <p className="eyebrow">Por que isso funciona</p>
-            <h2>Posicionamento forte para loja e oficina na mesma página.</h2>
+            <p className="eyebrow">Por que comprar com a G&amp;M</p>
+            <h2>Compra simples, do orçamento até a peça na mão.</h2>
           </div>
 
           <div className="advantages-grid">
@@ -130,8 +130,8 @@ export default function App() {
 
         <section id="contato" className="content-section cta-section">
           <div>
-            <p className="eyebrow">Próximo passo</p>
-            <h2>Troque seus contatos, endereço e catálogo e a página já fica pronta para uso.</h2>
+            <p className="eyebrow">Fale com a gente</p>
+            <h2>Mande o modelo da sua moto e a peça que precisa. A gente responde com o orçamento.</h2>
           </div>
 
           <div className="contact-card">
