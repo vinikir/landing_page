@@ -50,10 +50,10 @@ export default function ProdutosDisponiveis({ whatsappDigitos }) {
     )}`
 
   return (
-    <section id="estoque" className="content-section">
+    <section id="estoque" className="content-section estoque-pagina">
       <div className="section-heading">
         <p className="eyebrow">Em estoque</p>
-        <h2>Produtos disponíveis agora.</h2>
+        <h1>Produtos disponíveis agora.</h1>
       </div>
 
       <p className="aviso-estoque">

@@ -76,7 +76,9 @@ a {
 .brand,
 .hero h1,
 .hero-card h2,
-.section-heading h2 {
+.section-heading h2,
+.estoque-pagina h1,
+.estoque-cta h2 {
   font-family: 'Bebas Neue', sans-serif;
   letter-spacing: 0.04em;
 }
@@ -273,7 +275,9 @@ a {
   margin-bottom: 1.5rem;
 }
 
-.section-heading h2 {
+.section-heading h2,
+.estoque-pagina h1,
+.estoque-cta h2 {
   margin: 0;
   font-size: clamp(2.2rem, 5vw, 4.2rem);
   line-height: 1;
@@ -578,5 +582,53 @@ a {
   .produto-btn {
     padding: 0.7rem 0.5rem;
     font-size: 0.8rem;
+  }
+}
+
+.estoque-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 2.5rem;
+  border: 1px solid rgba(255, 110, 24, 0.35);
+  border-radius: 32px;
+  background: linear-gradient(120deg, rgba(255, 110, 24, 0.14), var(--panel) 60%);
+  color: inherit;
+}
+
+.estoque-cta h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1;
+}
+
+.estoque-cta:hover .primary-btn {
+  transform: translateY(-2px);
+}
+
+.hero-compacto {
+  padding-bottom: 0;
+}
+
+.estoque-pagina {
+  padding-top: 2.5rem;
+}
+
+.estoque-pagina h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 5vw, 4.2rem);
+  line-height: 1;
+}
+
+@media (max-width: 560px) {
+  .estoque-cta {
+    padding: 1.5rem;
+  }
+
+  .estoque-cta .primary-btn {
+    width: 100%;
+    text-align: center;
   }
 }

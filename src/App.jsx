@@ -1,4 +1,4 @@
-import ProdutosDisponiveis from './ProdutosDisponiveis'
+import { contato } from './contato'
 
 const highlights = [
   { value: '2500+', label: 'peças em estoque' },
@@ -28,16 +28,6 @@ const advantages = [
   'Orçamento rápido no WhatsApp',
 ]
 
-// Dados de contato: trocar pelos reais (WhatsApp só com dígitos, com DDI 55).
-const contato = {
-  whatsapp: '(11) 96564-0477',
-  whatsappDigitos: '5511965640477',
-  endereco: 'Carapicuíba, São Paulo',
-  instagram: 'gempecasonline',
-}
-contato.whatsappLink = `https://wa.me/${contato.whatsappDigitos}?text=${encodeURIComponent('Olá! Quero um orçamento.')}`
-contato.instagramLink = `https://instagram.com/${contato.instagram}`
-
 export default function App() {
   return (
     <div className="page-shell" id="top">
@@ -52,7 +42,7 @@ export default function App() {
           </a>
           <nav>
             <a href="#servicos">Produtos</a>
-            <a href="#estoque">Em estoque</a>
+            <a href="/produtos">Em estoque</a>
             <a href="#diferenciais">Diferenciais</a>
             <a href="#contato">Contato</a>
           </nav>
@@ -115,7 +105,15 @@ export default function App() {
           </div>
         </section>
 
-        <ProdutosDisponiveis whatsappDigitos={contato.whatsappDigitos} />
+        <section className="content-section">
+          <a className="estoque-cta" href="/produtos">
+            <div>
+              <p className="eyebrow">Em estoque</p>
+              <h2>Veja os produtos disponíveis e os preços.</h2>
+            </div>
+            <span className="primary-btn">Ver produtos em estoque</span>
+          </a>
+        </section>
 
         <section id="diferenciais" className="content-section contrast-section">
           <div className="section-heading">
